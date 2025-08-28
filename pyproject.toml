@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-frequency-spectrum-analysis"
+version = "0.1.0"
+description = "Compute a radial frequency profile of an image's 2D Fourier spectrum, the feature behind many GAN and deepfake artefact studies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+keywords = ["deepfake-detection", "fft", "frequency-analysis", "gan-detection", "image-forensics", "synthetic-media", "computer-vision"]
+
+[project.scripts]
+spectrum = "spectrum.__main__:main"
+
+[project.optional-dependencies]
+image = ["Pillow"]
+
+[tool.setuptools]
+packages = ["spectrum"]
